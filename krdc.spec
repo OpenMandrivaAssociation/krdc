@@ -7,7 +7,7 @@
 
 Summary:	KDE Remote Desktop Client
 Name:		krdc
-Version:	26.08.3
+Version:	26.12.0
 Release:	%{?git:0.%{git}.}1
 License:	GPLv2+
 Group:		Graphical desktop/KDE
@@ -23,7 +23,6 @@ Source0:	https://invent.kde.org/network/krdc/-/archive/%{gitbranch}/krdc-%{gitbr
 %else
 Source0:	https://download.kde.org/%{ftpdir}/release-service/%{version}/src/krdc-%{version}.tar.xz
 %endif
-Patch0:		krdc-19.04.2-menuentry.patch
 BuildRequires:	pkgconfig(libvncserver)
 BuildRequires:	cmake(ECM)
 BuildRequires:	cmake(KF6DocTools)
@@ -54,6 +53,10 @@ BuildRequires:	cmake(PlasmaActivities)
 BuildRequires:	pkgconfig(libssh)
 BuildRequires:	pkgconfig(fuse3)
 BuildRequires:	cmake(FreeRDP) >= 3.0
+BuildRequires:	pkgconfig(spice-client-glib-2.0)
+BuildRequires:	pkgconfig(glib-2.0)
+BuildRequires:	pkgconfig(gobject-2.0)
+BuildRequires:	pkgconfig(gio-2.0)
 Requires:	%{libkrdccore} = %{EVRD}
 
 %rename plasma6-krdc
