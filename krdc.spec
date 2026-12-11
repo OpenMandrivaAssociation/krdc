@@ -40,6 +40,7 @@ BuildRequires:	cmake(KF6Wallet)
 BuildRequires:	cmake(KF6WidgetsAddons)
 BuildRequires:	cmake(KF6NotifyConfig)
 BuildRequires:	cmake(KF6I18n)
+BuildRequires:	cmake(KF6Crash)
 BuildRequires:	cmake(Qt6Core)
 BuildRequires:	cmake(Qt6Gui)
 BuildRequires:	cmake(Qt6Widgets)
@@ -81,6 +82,7 @@ compatible server. VNC and RDP are supported.
 %{_datadir}/metainfo/org.kde.krdc.appdata.xml
 %{_datadir}/qlogging-categories6/krdc.categories
 %{_datadir}/mime/packages/org.kde.krdc-mime.xml
+%{_datadir}/mime/packages/org.kde.krdc-spice-mime.xml
 %{_datadir}/icons/hicolor/scalable/apps/krdc.svg
 
 #----------------------------------------------------------------------------
